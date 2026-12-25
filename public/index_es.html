@@ -36,7 +36,7 @@
 <meta name="twitter:description" content="Aprende japonés útil para viajar a Japón con 15 unidades, 100 vídeos de diálogos reales en Japón, 104 Kana con trazos, Práctica de Voz guiada y Traducción Bidireccional en Vivo.">
 <meta name="twitter:image" content="https://nihongo.appengine.fun/images/og.png">
 <meta name="twitter:image:alt" content="NihonGo — Japonés de Viaje, 100 Vídeos Reales, Práctica de Voz y Traducción">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://appengine.fun/#organization", "name": "AE Interactive", "url": "https://appengine.fun/", "sameAs": ["https://www.youtube.com/@appengine-a", "https://languages.appengine.fun/"]}, {"@type": "WebSite", "@id": "https://nihongo.appengine.fun/#website", "name": "NihonGo", "url": "https://nihongo.appengine.fun/", "inLanguage": ["en", "zh-Hant", "zh-Hans", "es"], "publisher": {"@id": "https://appengine.fun/#organization"}}, {"@type": "SoftwareApplication", "name": "NihonGo Travel Japanese", "softwareVersion": "1.2.0", "operatingSystem": "iOS 17.0+, iPadOS 17.0+", "applicationCategory": "EducationApplication", "url": "https://nihongo.appengine.fun", "image": "https://nihongo.appengine.fun/images/og.png", "inLanguage": ["en", "zh-Hant", "zh-Hans", "es"], "isAccessibleForFree": true, "offers": [{"@type": "Offer", "name": "Free Forever", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "NihonGo Pro Lifetime", "price": "3.99", "priceCurrency": "USD"}], "publisher": {"@id": "https://appengine.fun/#organization"}, "downloadUrl": "https://apps.apple.com/app/id6836279889", "installUrl": "https://apps.apple.com/app/id6836279889"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AE Interactive", "item": "https://appengine.fun/"}, {"@type": "ListItem", "position": 2, "name": "AE Languages", "item": "https://languages.appengine.fun/"}, {"@type": "ListItem", "position": 3, "name": "NihonGo", "item": "https://nihongo.appengine.fun/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://appengine.fun/#organization", "name": "AE Interactive", "url": "https://appengine.fun/", "sameAs": ["https://www.youtube.com/@appengine-a", "https://languages.appengine.fun/"]}, {"@type": "WebSite", "@id": "https://nihongo.appengine.fun/#website", "name": "NihonGo", "url": "https://nihongo.appengine.fun/", "inLanguage": ["en", "zh-Hant", "zh-Hans", "es"], "publisher": {"@id": "https://appengine.fun/#organization"}}, {"@type": "SoftwareApplication", "name": "NihonGo Travel Japanese", "softwareVersion": "1.2.0", "operatingSystem": "iOS 17.0+, iPadOS 17.0+, Android 8.0+", "applicationCategory": "EducationApplication", "url": "https://nihongo.appengine.fun", "image": "https://nihongo.appengine.fun/images/og.png", "inLanguage": ["en", "zh-Hant", "zh-Hans", "es"], "isAccessibleForFree": true, "offers": [{"@type": "Offer", "name": "Free Forever", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "NihonGo Pro Lifetime", "price": "3.99", "priceCurrency": "USD"}], "publisher": {"@id": "https://appengine.fun/#organization"}, "downloadUrl": ["https://apps.apple.com/app/id6836279889", "https://play.google.com/store/apps/details?id=fun.appengine.nihongo"], "installUrl": ["https://apps.apple.com/app/id6836279889", "https://play.google.com/store/apps/details?id=fun.appengine.nihongo"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AE Interactive", "item": "https://appengine.fun/"}, {"@type": "ListItem", "position": 2, "name": "AE Languages", "item": "https://languages.appengine.fun/"}, {"@type": "ListItem", "position": 3, "name": "NihonGo", "item": "https://nihongo.appengine.fun/"}]}]}</script>
 <style>
 :root {
   --bg: #070913;
@@ -113,10 +113,16 @@ h1 span { background: linear-gradient(125deg, #818CF8 0%, #2DD4BF 62%, #FB7185 1
   background: #fff; color: #090D16; border: 1px solid rgba(255,255,255,0.85);
   padding: 9px 20px; gap: 10px; box-shadow: 0 12px 30px rgba(255,255,255,0.16), 0 8px 24px rgba(99,102,241,0.28);
 }
-.btn-appstore svg { width: 20px; height: 24px; fill: currentColor; flex-shrink: 0; }
-.btn-appstore .as-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.12; text-align: left; }
-.btn-appstore .as-sub { font-size: 10px; font-weight: 700; opacity: 0.72; letter-spacing: 0.2px; }
-.btn-appstore .as-main { font-size: 15px; font-weight: 850; letter-spacing: -0.2px; }
+.btn-googleplay {
+  background: linear-gradient(135deg, #2DD4BF, #10B981); color: #051314; border: 1px solid rgba(94,234,212,0.85);
+  padding: 9px 20px; gap: 10px; box-shadow: 0 12px 30px rgba(45,212,191,0.22), 0 8px 24px rgba(16,185,129,0.24);
+}
+.btn-appstore svg, .btn-googleplay svg { width: 20px; height: 24px; fill: currentColor; flex-shrink: 0; }
+.btn-appstore .as-copy, .btn-googleplay .as-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.12; text-align: left; }
+.btn-appstore .as-sub, .btn-googleplay .as-sub { font-size: 10px; font-weight: 700; opacity: 0.72; letter-spacing: 0.2px; }
+.btn-appstore .as-main, .btn-googleplay .as-main { font-size: 15px; font-weight: 850; letter-spacing: -0.2px; }
+.store-cta-group { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.store-cta-stack { display: flex; flex-direction: column; gap: 10px; }
 .nav-cta {
   display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
   background: linear-gradient(135deg, #6366F1, #14B8A6); color: #fff; text-decoration: none;
@@ -226,7 +232,7 @@ footer a:hover { color: var(--teal); }
         <a href="/support?lang=es">Soporte</a>
       </div>
       <div class="lang-picker" role="navigation" aria-label="Language"><a href="/?lang=en">EN</a><a href="/?lang=zh-Hant">繁中</a><a href="/?lang=zh-Hans">简中</a><a href="/?lang=es" class="active">ES</a></div>
-      <a class="nav-cta" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer">Descargar</a>
+      <a class="nav-cta" href="/?lang=es#download">Descargar</a>
     </div>
   </nav>
 </header>
@@ -235,9 +241,10 @@ footer a:hover { color: var(--teal); }
     <div class="badge">15 LECCIONES · 100 DIÁLOGOS EN JAPÓN · TRADUCCIÓN EN VIVO · SIN ANUNCIOS</div>
     <h1>Habla Japonés Real <span>Antes de Aterrizar en Tokio</span></h1>
     <p class="hero-sub">Desde trazos de Kana y 100 vídeos de diálogos reales en Japón hasta rol práctico en 12 escenarios y traducción bidireccional de voz al instante—sin cuentas ni rastreo.</p>
-    <div class="status-pill"> Disponible en App Store · Gratis para empezar · iPhone / iPad / iPhone Duo</div>
+    <div class="status-pill">Disponible en App Store y Google Play · iOS y Android</div>
     <div class="hero-cta">
       <a class="btn btn-appstore" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="as-copy"><span class="as-sub">Descárgalo gratis en</span><span class="as-main">App Store</span></span></a>
+      <a class="btn btn-googleplay" href="https://play.google.com/store/apps/details?id=fun.appengine.nihongo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.43-1.05V2.864c0-.41.16-.78.43-1.05zm1.42-.72l11.27 6.45-2.55 2.55L5.03 1.094zm0 21.812l8.72-9.0 2.55 2.55-11.27 6.45zm12.71-7.28l2.57-1.47c.84-.48.84-1.82 0-2.3l-2.57-1.47-2.85 2.62 2.85 2.62z"/></svg><span class="as-copy"><span class="as-sub">Disponible en</span><span class="as-main">Google Play</span></span></a>
       <a class="btn btn-primary" href="#audio">▶ Escuchar Frases Reales</a>
       <a class="btn btn-ghost" href="#preview">Ver Capturas ↓</a>
     </div>
@@ -377,7 +384,10 @@ footer a:hover { color: var(--teal); }
           </div>
           <ul class="price-list" style="margin-top:16px;"><li><span class="chk">✓</span><span>Tabla completa de 104 Kana y práctica de trazos</span></li><li><span class="chk">✓</span><span>160 tarjetas SRS de vocabulario y 4 modos de test</span></li><li><span class="chk">✓</span><span>Lecciones 1–3 y 10 vídeos reales (2 por categoría)</span></li><li><span class="chk">✓</span><span>Cuota diaria gratis de Tutor de Voz (5/día) e Intérprete (8/día)</span></li></ul>
         </div>
-        <a class="btn btn-ghost" style="justify-content:center;" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer">Descargar gratis en App Store</a>
+        <div class="store-cta-stack">
+          <a class="btn btn-ghost" style="justify-content:center;" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer">Descargar gratis en App Store</a>
+          <a class="btn btn-ghost" style="justify-content:center;" href="https://play.google.com/store/apps/details?id=fun.appengine.nihongo" target="_blank" rel="noopener noreferrer">Descargar gratis en Google Play</a>
+        </div>
       </article>
       <article class="price-card pro">
         <div>
@@ -390,16 +400,16 @@ footer a:hover { color: var(--teal); }
           </div>
           <ul class="price-list" style="margin-top:16px;"><li><span class="chk">✓</span><span>Las 15 lecciones guiadas de viaje (4–15 desbloqueadas)</span></li><li><span class="chk">✓</span><span>Los 100 vídeos de diálogo real y 200 audios nativos</span></li><li><span class="chk">✓</span><span>Turnos ilimitados de práctica oral en 12 escenarios</span></li><li><span class="chk">✓</span><span>Intérprete de voz bidireccional sin límites (uso offline)</span></li></ul>
         </div>
-        <a class="btn btn-appstore" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="as-copy"><span class="as-sub">Descárgalo gratis en</span><span class="as-main">App Store</span></span></a>
+        <div class="store-cta-group"><a class="btn btn-appstore" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="as-copy"><span class="as-sub">Descárgalo gratis en</span><span class="as-main">App Store</span></span></a><a class="btn btn-googleplay" href="https://play.google.com/store/apps/details?id=fun.appengine.nihongo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.43-1.05V2.864c0-.41.16-.78.43-1.05zm1.42-.72l11.27 6.45-2.55 2.55L5.03 1.094zm0 21.812l8.72-9.0 2.55 2.55-11.27 6.45zm12.71-7.28l2.57-1.47c.84-.48.84-1.82 0-2.3l-2.57-1.47-2.85 2.62 2.85 2.62z"/></svg><span class="as-copy"><span class="as-sub">Disponible en</span><span class="as-main">Google Play</span></span></a></div>
       </article>
     </div>
   </section>
 
-  <section class="cta-banner">
+  <section class="cta-banner" id="download">
     <img src="/images/icon.webp" alt="NihonGo" width="64" height="64">
     <h2>¿Listo para Tu Próximo Viaje a Japón?</h2>
-    <p>Descarga gratis para iPhone e iPad, sin crear cuenta.</p>
-    <a class="btn btn-appstore" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="as-copy"><span class="as-sub">Descárgalo gratis en</span><span class="as-main">App Store</span></span></a>
+    <p>Descarga gratis para iPhone, iPad y Android, sin crear cuenta.</p>
+    <div class="store-cta-group"><a class="btn btn-appstore" href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="as-copy"><span class="as-sub">Descárgalo gratis en</span><span class="as-main">App Store</span></span></a><a class="btn btn-googleplay" href="https://play.google.com/store/apps/details?id=fun.appengine.nihongo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.43-1.05V2.864c0-.41.16-.78.43-1.05zm1.42-.72l11.27 6.45-2.55 2.55L5.03 1.094zm0 21.812l8.72-9.0 2.55 2.55-11.27 6.45zm12.71-7.28l2.57-1.47c.84-.48.84-1.82 0-2.3l-2.57-1.47-2.85 2.62 2.85 2.62z"/></svg><span class="as-copy"><span class="as-sub">Disponible en</span><span class="as-main">Google Play</span></span></a></div>
   </section>
 </main>
 
@@ -408,6 +418,7 @@ footer a:hover { color: var(--teal); }
   <div style="display:flex;gap:16px;flex-wrap:wrap;">
     <a href="/?lang=es">NihonGo</a>
     <a href="https://apps.apple.com/app/id6836279889" target="_blank" rel="noopener noreferrer">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=fun.appengine.nihongo" target="_blank" rel="noopener noreferrer">Google Play</a>
     <a href="/privacy?lang=es">Privacidad</a>
     <a href="/support?lang=es">Soporte</a>
     <a href="https://appengine.fun" target="_blank" rel="noopener noreferrer">Estudio AE Interactive</a>

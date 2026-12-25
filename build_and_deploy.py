@@ -23,12 +23,14 @@ HOSTNAME = "nihongo.appengine.fun"
 ORIGIN = f"https://{HOSTNAME}"
 APP_STORE_ID = "6836279889"
 APP_STORE_URL = f"https://apps.apple.com/app/id{APP_STORE_ID}"
+ANDROID_PACKAGE_ID = "fun.appengine.nihongo"
+GOOGLE_PLAY_URL = f"https://play.google.com/store/apps/details?id={ANDROID_PACKAGE_ID}"
 
 CONTENT = {
     "en": {
         "html_lang": "en",
-        "title": "NihonGo — Travel Japanese, 100 Real-Life Video Dialogues, Voice Coach & Live Translation",
-        "desc": "Master real-life travel Japanese with 15 lessons, 100 real-life Japan travel video dialogues, 104 Kana stroke practice, an on-device Voice Coach, and Live Two-Way Voice Translation.",
+        "title": "NihonGo — Free Travel Japanese App: 100 Videos & Kana",
+        "desc": "Speak real travel Japanese before your Japan trip. Free iOS & Android app with 104 Kana stroke drills, 100 real video dialogues, Voice Coach & live translation. No ads.",
         "keywords": "NihonGo,travel Japanese,hiragana,katakana,voice roleplay,live voice translation,Japanese travel dialogues,learn Japanese,AE Interactive",
         "nav_privacy": "Privacy",
         "nav_support": "Support",
@@ -36,9 +38,11 @@ CONTENT = {
         "hero_badge": "15 LESSONS · 100 TRAVEL VIDEO DIALOGUES · LIVE TRANSLATION · ZERO ADS",
         "hero_title": "Speak Real Japanese <span>Before Your Trip Lands</span>",
         "hero_sub": "From Kana fundamentals and 100 real-life Japan travel video dialogues to a 12-scene on-device Voice Coach roleplay and live two-way voice translation—crafted with zero accounts and zero tracking.",
-        "status_pill": "Available Now on App Store · iPhone, iPad & iPhone Duo",
+        "status_pill": "Available on App Store & Google Play · iOS & Android",
         "cta_store_sub": "Download Free on",
         "cta_store_main": "App Store",
+        "cta_play_sub": "Get it on",
+        "cta_play_main": "Google Play",
         "cta_audio": "▶ Hear Native Phrases",
         "cta_screens": "Explore Screens ↓",
         "sec_audio_badge": "REAL IN-APP STUDIO AUDIO · NATURAL ROMAJI PARTICLES",
@@ -88,8 +92,9 @@ CONTENT = {
             "Unlimited two-way Live Voice Interpreter (offline-ready)",
         ],
         "bottom_cta_title": "Ready for Your Next Trip to Japan?",
-        "bottom_cta_sub": "Free to download on iPhone & iPad—no sign-up required.",
+        "bottom_cta_sub": "Free to download on iPhone, iPad & Android—no sign-up required.",
         "appstore_btn_label": "Download Free on the App Store",
+        "googleplay_btn_label": "Get it Free on Google Play",
         "privacy_title": "Privacy Policy — NihonGo",
         "privacy_updated": "Last Updated: November 18, 2026",
         "privacy_sections": [
@@ -111,7 +116,7 @@ CONTENT = {
     },
     "zh-Hant": {
         "html_lang": "zh-Hant",
-        "title": "NihonGo — 旅日會話、100 個日本旅遊實境對話、互動口說練習與雙向語音翻譯",
+        "title": "NihonGo — 免費日本旅遊日語 App：五十音與 100 實境影片",
         "desc": "從五十音筆順打底、100 個日本旅遊實境對話影片，到 12 情境互動對話練習與繁中／日語雙向即時語音翻譯，免登入零追蹤。",
         "keywords": "NihonGo,日語學習,日本旅遊日語,五十音,日語對話練習,雙向語音翻譯,日本旅遊實境對話,即時日文口譯,AE Interactive",
         "nav_privacy": "隱私權政策",
@@ -120,9 +125,11 @@ CONTENT = {
         "hero_badge": "15 堂系統課 · 100 個日本旅遊實境對話 · 雙向語音翻譯 · 零廣告追蹤",
         "hero_title": "落地日本前，<span>先開口說出地道旅日會話</span>",
         "hero_sub": "從五十音筆順與 100 個日本旅遊實境對話預習，銜接店員主動提問模擬，再到結帳櫃檯雙向即時語音翻譯——全程免註冊、零廣告、本機隱私優先。",
-        "status_pill": "App Store 正式上架 · 免費下載體驗 · iPhone / iPad / iPhone Duo",
+        "status_pill": "App Store / Google Play 雙平台推出 · iOS & Android 免費下載",
         "cta_store_sub": "立即前往下載",
         "cta_store_main": "App Store",
+        "cta_play_sub": "立即前往下載",
+        "cta_play_main": "Google Play",
         "cta_audio": "▶ 試聽原生發音",
         "cta_screens": "瀏覽實機畫面 ↓",
         "sec_audio_badge": "收錄真實 App 錄音室語音 · 助詞自然標註羅馬拼音",
@@ -172,8 +179,9 @@ CONTENT = {
             "即時雙向語音口譯無限次使用（支援離線翻譯包）",
         ],
         "bottom_cta_title": "下一趟日本旅行，帶這套就夠了",
-        "bottom_cta_sub": "App Store 免費下載、免註冊登入，打開就能開始練日語。",
+        "bottom_cta_sub": "在 iPhone、iPad 與 Android 免費下載、免註冊登入，打開就能開始練日語。",
         "appstore_btn_label": "前往 App Store 免費下載",
+        "googleplay_btn_label": "前往 Google Play 免費下載",
         "privacy_title": "NihonGo 隱私權政策",
         "privacy_updated": "最後更新日期：2026 年 11 月 18 日",
         "privacy_sections": [
@@ -195,7 +203,7 @@ CONTENT = {
     },
     "zh-Hans": {
         "html_lang": "zh-Hans",
-        "title": "NihonGo — 旅游日语、100 个日本旅游实景对话、互动口语练习与双向语音翻译",
+        "title": "NihonGo — 免费日本旅游日语 App：五十音与 100 实景视频",
         "desc": "从五十音笔顺打底、100 个日本旅游实景对话视频，到 12 情景互动口语对话与简中／日语双向实时语音翻译，无需登录零追踪。",
         "keywords": "NihonGo,日语学习,日本旅游日语,五十音,日语对话练习,双向语音翻译,日本旅游实景对话,双向实时口译,AE Interactive",
         "nav_privacy": "隐私政策",
@@ -204,9 +212,11 @@ CONTENT = {
         "hero_badge": "15 节实战课 · 100 个日本旅游实景对话 · 双向语音翻译 · 零广告追踪",
         "hero_title": "落地日本前，<span>先开口说出地道旅游日语</span>",
         "hero_sub": "从五十音手写临摹与 100 个日本旅游实景对话预习，衔接店员主动提问模拟，再到柜台现场双向实时语音翻译——全程免注册、无广告、本地隐私优先。",
-        "status_pill": "App Store 正式上线 · 免费下载体验 · iPhone / iPad / iPhone Duo",
+        "status_pill": "App Store / Google Play 双平台上线 · iOS & Android 免费下载",
         "cta_store_sub": "前往免费下载",
         "cta_store_main": "App Store",
+        "cta_play_sub": "前往免费下载",
+        "cta_play_main": "Google Play",
         "cta_audio": "▶ 试听原生发音",
         "cta_screens": "查看实机截图 ↓",
         "sec_audio_badge": "内置录音室真人发音 · 助词自然标注罗马音",
@@ -256,8 +266,9 @@ CONTENT = {
             "双向实时语音口译无限次使用（支持离线翻译包）",
         ],
         "bottom_cta_title": "下一趟日本之旅，打开就能用",
-        "bottom_cta_sub": "App Store 免费下载、无需注册账号，出发前练好开口第一句。",
+        "bottom_cta_sub": "在 iPhone、iPad 与 Android 免费下载、无需注册账号，出发前练好开口第一句。",
         "appstore_btn_label": "前往 App Store 免费下载",
+        "googleplay_btn_label": "前往 Google Play 免费下载",
         "privacy_title": "NihonGo 隐私政策",
         "privacy_updated": "最后更新日期：2026 年 11 月 18 日",
         "privacy_sections": [
@@ -288,9 +299,11 @@ CONTENT = {
         "hero_badge": "15 LECCIONES · 100 DIÁLOGOS EN JAPÓN · TRADUCCIÓN EN VIVO · SIN ANUNCIOS",
         "hero_title": "Habla Japonés Real <span>Antes de Aterrizar en Tokio</span>",
         "hero_sub": "Desde trazos de Kana y 100 vídeos de diálogos reales en Japón hasta rol práctico en 12 escenarios y traducción bidireccional de voz al instante—sin cuentas ni rastreo.",
-        "status_pill": "Disponible en App Store · Gratis para empezar · iPhone / iPad / iPhone Duo",
+        "status_pill": "Disponible en App Store y Google Play · iOS y Android",
         "cta_store_sub": "Descárgalo gratis en",
         "cta_store_main": "App Store",
+        "cta_play_sub": "Disponible en",
+        "cta_play_main": "Google Play",
         "cta_audio": "▶ Escuchar Frases Reales",
         "cta_screens": "Ver Capturas ↓",
         "sec_audio_badge": "AUDIO REAL DE LA APP · ROMAJI CON PARTÍCULAS CLARAS",
@@ -340,8 +353,9 @@ CONTENT = {
             "Intérprete de voz bidireccional sin límites (uso offline)",
         ],
         "bottom_cta_title": "¿Listo para Tu Próximo Viaje a Japón?",
-        "bottom_cta_sub": "Descarga gratis para iPhone e iPad, sin crear cuenta.",
+        "bottom_cta_sub": "Descarga gratis para iPhone, iPad y Android, sin crear cuenta.",
         "appstore_btn_label": "Descargar gratis en App Store",
+        "googleplay_btn_label": "Descargar gratis en Google Play",
         "privacy_title": "Política de Privacidad — NihonGo",
         "privacy_updated": "Última actualización: 18 de noviembre de 2026",
         "privacy_sections": [
@@ -510,10 +524,16 @@ h1 span { background: linear-gradient(125deg, #818CF8 0%, #2DD4BF 62%, #FB7185 1
   background: #fff; color: #090D16; border: 1px solid rgba(255,255,255,0.85);
   padding: 9px 20px; gap: 10px; box-shadow: 0 12px 30px rgba(255,255,255,0.16), 0 8px 24px rgba(99,102,241,0.28);
 }
-.btn-appstore svg { width: 20px; height: 24px; fill: currentColor; flex-shrink: 0; }
-.btn-appstore .as-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.12; text-align: left; }
-.btn-appstore .as-sub { font-size: 10px; font-weight: 700; opacity: 0.72; letter-spacing: 0.2px; }
-.btn-appstore .as-main { font-size: 15px; font-weight: 850; letter-spacing: -0.2px; }
+.btn-googleplay {
+  background: linear-gradient(135deg, #2DD4BF, #10B981); color: #051314; border: 1px solid rgba(94,234,212,0.85);
+  padding: 9px 20px; gap: 10px; box-shadow: 0 12px 30px rgba(45,212,191,0.22), 0 8px 24px rgba(16,185,129,0.24);
+}
+.btn-appstore svg, .btn-googleplay svg { width: 20px; height: 24px; fill: currentColor; flex-shrink: 0; }
+.btn-appstore .as-copy, .btn-googleplay .as-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.12; text-align: left; }
+.btn-appstore .as-sub, .btn-googleplay .as-sub { font-size: 10px; font-weight: 700; opacity: 0.72; letter-spacing: 0.2px; }
+.btn-appstore .as-main, .btn-googleplay .as-main { font-size: 15px; font-weight: 850; letter-spacing: -0.2px; }
+.store-cta-group { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.store-cta-stack { display: flex; flex-direction: column; gap: 10px; }
 .nav-cta {
   display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
   background: linear-gradient(135deg, #6366F1, #14B8A6); color: #fff; text-decoration: none;
@@ -650,6 +670,10 @@ def appstore_badge_svg() -> str:
     return '<svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>'
 
 
+def playstore_badge_svg() -> str:
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.43-1.05V2.864c0-.41.16-.78.43-1.05zm1.42-.72l11.27 6.45-2.55 2.55L5.03 1.094zm0 21.812l8.72-9.0 2.55 2.55-11.27 6.45zm12.71-7.28l2.57-1.47c.84-.48.84-1.82 0-2.3l-2.57-1.47-2.85 2.62 2.85 2.62z"/></svg>'
+
+
 def nav_html(lang: str, route: str, t: dict) -> str:
     langs = [("en", "EN"), ("zh-Hant", "繁中"), ("zh-Hans", "简中"), ("es", "ES")]
     lang_links = []
@@ -673,7 +697,7 @@ def nav_html(lang: str, route: str, t: dict) -> str:
         <a href="/support{q}"{s_cls}>{html_mod.escape(t['nav_support'])}</a>
       </div>
       <div class="lang-picker" role="navigation" aria-label="Language">{''.join(lang_links)}</div>
-      <a class="nav-cta" href="{APP_STORE_URL}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['nav_download'])}</a>
+      <a class="nav-cta" href="/{q}#download">{html_mod.escape(t['nav_download'])}</a>
     </div>
   </nav>
 </header>"""
@@ -687,6 +711,7 @@ def footer_html(lang: str, t: dict) -> str:
   <div style="display:flex;gap:16px;flex-wrap:wrap;">
     <a href="/{q}">NihonGo</a>
     <a href="{APP_STORE_URL}" target="_blank" rel="noopener noreferrer">App Store</a>
+    <a href="{GOOGLE_PLAY_URL}" target="_blank" rel="noopener noreferrer">Google Play</a>
     <a href="/privacy{q}">{html_mod.escape(t['nav_privacy'])}</a>
     <a href="/support{q}">{html_mod.escape(t['nav_support'])}</a>
     <a href="https://appengine.fun" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['studio_link_label'])}</a>
@@ -713,7 +738,7 @@ def head_html(lang: str, t: dict, title: str, canonical_path: str, faq_items: li
         "@type": "SoftwareApplication",
         "name": 'NihonGo Travel Japanese',
         "softwareVersion": '1.2.0',
-        "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+        "operatingSystem": "iOS 17.0+, iPadOS 17.0+, Android 8.0+",
         "applicationCategory": "EducationApplication",
         "url": ORIGIN,
         "image": f"{ORIGIN}/images/og.png",
@@ -726,8 +751,8 @@ def head_html(lang: str, t: dict, title: str, canonical_path: str, faq_items: li
         "publisher": {"@id": "https://appengine.fun/#organization"},
     }
     if APP_STORE_URL:
-        app_schema["downloadUrl"] = APP_STORE_URL
-        app_schema["installUrl"] = APP_STORE_URL
+        app_schema["downloadUrl"] = [APP_STORE_URL, GOOGLE_PLAY_URL]
+        app_schema["installUrl"] = [APP_STORE_URL, GOOGLE_PLAY_URL]
     graph: list[dict] = [
         {
             "@type": "Organization",
@@ -860,6 +885,12 @@ def build_home(lang: str, t: dict) -> str:
         f'<span class="as-copy"><span class="as-sub">{html_mod.escape(t["cta_store_sub"])}</span>'
         f'<span class="as-main">{html_mod.escape(t["cta_store_main"])}</span></span></a>'
     )
+    googleplay_btn = (
+        f'<a class="btn btn-googleplay" href="{GOOGLE_PLAY_URL}" target="_blank" rel="noopener noreferrer">'
+        f'{playstore_badge_svg()}'
+        f'<span class="as-copy"><span class="as-sub">{html_mod.escape(t["cta_play_sub"])}</span>'
+        f'<span class="as-main">{html_mod.escape(t["cta_play_main"])}</span></span></a>'
+    )
 
     return f"""{head_html(lang, t, t['title'], '/')}
 <body>
@@ -869,9 +900,10 @@ def build_home(lang: str, t: dict) -> str:
     <div class="badge">{html_mod.escape(t['hero_badge'])}</div>
     <h1>{t['hero_title']}</h1>
     <p class="hero-sub">{html_mod.escape(t['hero_sub'])}</p>
-    <div class="status-pill"> {html_mod.escape(t['status_pill'])}</div>
+    <div class="status-pill">{html_mod.escape(t['status_pill'])}</div>
     <div class="hero-cta">
       {appstore_btn}
+      {googleplay_btn}
       <a class="btn btn-primary" href="#audio">{html_mod.escape(t['cta_audio'])}</a>
       <a class="btn btn-ghost" href="#preview">{html_mod.escape(t['cta_screens'])}</a>
     </div>
@@ -921,7 +953,10 @@ def build_home(lang: str, t: dict) -> str:
           </div>
           <ul class="price-list" style="margin-top:16px;">{free_lis}</ul>
         </div>
-        <a class="btn btn-ghost" style="justify-content:center;" href="{APP_STORE_URL}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['appstore_btn_label'])}</a>
+        <div class="store-cta-stack">
+          <a class="btn btn-ghost" style="justify-content:center;" href="{APP_STORE_URL}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['appstore_btn_label'])}</a>
+          <a class="btn btn-ghost" style="justify-content:center;" href="{GOOGLE_PLAY_URL}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['googleplay_btn_label'])}</a>
+        </div>
       </article>
       <article class="price-card pro">
         <div>
@@ -934,16 +969,16 @@ def build_home(lang: str, t: dict) -> str:
           </div>
           <ul class="price-list" style="margin-top:16px;">{pro_lis}</ul>
         </div>
-        {appstore_btn}
+        <div class="store-cta-group">{appstore_btn}{googleplay_btn}</div>
       </article>
     </div>
   </section>
 
-  <section class="cta-banner">
+  <section class="cta-banner" id="download">
     <img src="/images/icon.webp" alt="NihonGo" width="64" height="64">
     <h2>{html_mod.escape(t['bottom_cta_title'])}</h2>
     <p>{html_mod.escape(t['bottom_cta_sub'])}</p>
-    {appstore_btn}
+    <div class="store-cta-group">{appstore_btn}{googleplay_btn}</div>
   </section>
 </main>
 {footer_html(lang, t)}
@@ -1079,7 +1114,7 @@ def main() -> None:
             [f'    <xhtml:link rel="alternate" hreflang="{c}" href="{ORIGIN}{path}' + ("" if c == "en" else f"?lang={c}") + '"/>' for c in _site_langs]
             + [f'    <xhtml:link rel="alternate" hreflang="x-default" href="{ORIGIN}{path}"/>']
         )
-        return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>2026-11-26</lastmod>\n{links}\n    <priority>{prio}</priority>\n  </url>"
+        return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>2026-12-23</lastmod>\n{links}\n    <priority>{prio}</priority>\n  </url>"
 
     sitemap_urls = "\n".join(
         [_sm_entry("/", c, "1.0" if c == "en" else "0.9") for c in _site_langs]
